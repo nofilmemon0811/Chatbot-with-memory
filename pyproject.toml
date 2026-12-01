@@ -1,0 +1,6 @@
+[project]
+name = "recall-chatbot"
+version = "1.0.0"
+description = "Gemini chatbot with memory"
+# Local development: Python 3.11+. Vercel runs 3.12 (3.11 is not offered there).
+requires-python = ">=3.11"
